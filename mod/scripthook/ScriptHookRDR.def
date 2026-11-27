@@ -1,0 +1,15 @@
+; Import library for ScriptHookRDR.dll (Red Dead Redemption PC). The DLL exports MSVC-mangled
+; C++ names; '==' maps our plain C names onto them so MinGW can link without the SDK.
+LIBRARY ScriptHookRDR.dll
+EXPORTS
+shv_scriptRegister == ?scriptRegister@@YAXPEAUHINSTANCE__@@P6AXXZ@Z
+shv_scriptRegisterAdditionalThread == ?scriptRegisterAdditionalThread@@YAXPEAUHINSTANCE__@@P6AXXZ@Z
+shv_scriptUnregister == ?scriptUnregister@@YAXPEAUHINSTANCE__@@@Z
+shv_scriptWait == ?scriptWait@@YAXK@Z
+shv_nativeInit == ?nativeInit@@YAX_K@Z
+shv_nativePush64 == ?nativePush64@@YAX_K@Z
+shv_nativeCall == ?nativeCall@@YAPEA_KXZ
+shv_worldGetAllActors == ?worldGetAllActors@@YAHPEAHH@Z
+shv_getGlobalPtr == ?getGlobalPtr@@YAPEA_KH@Z
+shv_getScriptHandleBaseAddress == ?getScriptHandleBaseAddress@@YAPEAEH@Z
+shv_drawText == ?drawText@@YAXMMPEBDHHHHHMH@Z

@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+tools/trigger_lab/logs/
+mod/build/
+
+release/stage/
+release/*.zip
+tools/trigger_lab/data/calibration.json
+tools/awc/weapons_survey.csv
+build/
+# extracted game files, decompiled scripts, research dumps (not ours to publish)
+third_party/
+release/art/
+mod/build/
+release/stage/
+*.zip

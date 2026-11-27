@@ -1,0 +1,66 @@
+=== Nexus Mods page text (paste into the description; Nexus uses BBCode) ===
+
+NAME:     DualSense for RDR1 - Adaptive Triggers and Haptics
+VERSION:  1.0.0
+CATEGORY: Gameplay
+IMAGES:   release/banner.png (main image)
+SUMMARY (short):
+Adaptive triggers for every gun - each with its own pull, made from the game's own data for it - and haptics from
+what the game is really doing: John's real steps and hooves on the real ground, hits, gunfire, Dead Eye.
+
+--- DESCRIPTION ---
+
+[size=5][b]DualSense for RDR1[/b][/size]
+
+[b]All-in-one DualSense support for Red Dead Redemption on PC: adaptive triggers for every gun and haptics for everything John feels - on a cable or over Bluetooth, the same.[/b]
+It also drives the lightbar and the player LEDs, and shows Rockstar's own PlayStation buttons in the game.
+
+[size=4][b]Triggers[/b][/size]
+[list]
+[*]Every gun has its own pull, made from the game's own data for it: the time between shots, the clip, how it reloads, and its action (revolver hammer, lever, bolt, pump, break-open)
+[*]The shot fires exactly when the trigger breaks, and the recoil shoves back against your finger
+[*]Automatic guns - the Mauser, the Gatling and Browning - keep firing while held, every round kicks
+[*]Dead Eye: every painted target ticks, every shot of the volley kicks as it fires
+[*]Lasso: both triggers stiffen while you hold someone on the rope
+[*]Weapon wheel: L2/R2 click like a selector switch while you browse - never like a shot
+[/list]
+
+[size=4][b]Haptics[/b][/size]
+[list]
+[*]Hoofbeats from the game's own hooves at every gait, on the real ground (dirt, grass, mud, stone, gravel, wood, sand, snow, water)
+[*]John's footsteps from his own steps on the real ground - lighter when you walk slowly, heavier while carrying someone hogtied - and landings
+[*]Wading drags at every step, the deeper and faster the heavier; bushes rustle as you move through them
+[*]Hits from their direction, nearby gunfire and explosions from where they go off, a heartbeat at low health
+[*]Rain drops on the hat, thunder from where the lightning strikes
+[*]Fists and knives on every blow that lands, harder when it puts someone down
+[*]Honor rising or falling, skinning, trains, wagon and stagecoach bumps
+[*]Gun shots built from each gun's own recordings in the game's sound archives
+[*]Felt in cutscenes too; quiet in menus and loading screens
+[/list]
+
+[size=4][b]Lightbar and LEDs[/b][/size]
+Muzzle flash, hits, Dead Eye glow, the torch, a police flash while wanted, low health, honor, time of day; the player LEDs show the rounds left.
+
+[size=4][b]PlayStation buttons[/b][/size]
+The game's prompts and menus show PlayStation buttons instead of Xbox ones - Rockstar's own PS4 art from the game's files, no extra mod needed.
+
+[size=4][b]Requirements[/b][/size]
+[list]
+[*][url=https://www.nexusmods.com/reddeadredemption/mods/164]ScriptHookRDR[/url] by kepmehz (it brings the ASI loader, dinput8.dll)
+[*]Red Dead Redemption (PC, 2024 release), story mode
+[*]DualSense on a USB cable or Bluetooth (Bluetooth: no controller speaker)
+[*]DSX / DS4Windows closed, Steam Input OFF for Red Dead Redemption
+[/list]
+
+[size=4][b]Install[/b][/size]
+Manual install: copy everything from the zip into the game folder - the one with RDR.exe in it, not a subfolder:
+DualSenseRDR1.asi and the DualSenseRDR1 folder. Remove other DualSense mods. Settings are in DualSenseRDR1.ini
+(created on first start, every effect has its own strength; F9 or holding PS reloads it in game). To update, copy
+the new files over the old ones - your ini is kept. The mod changes none of the game's own files.
+
+[size=4][b]Open source[/b][/size]
+MIT licensed - source: https://github.com/OldKrab/rdr1-dualsense
+Haptics over Bluetooth thanks to SAxense: https://apps.sdore.me/SAxense
+
+--- CHANGELOG 1.0.0 (the file upload's changelog field) ---
+First release
